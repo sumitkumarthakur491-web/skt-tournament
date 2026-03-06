@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKT Tournament</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#0f0f0f;
+color:white;
+text-align:center;
+}
+
+header{
+background:linear-gradient(90deg,#ff4d00,#ffcc00);
+padding:20px;
+font-size:28px;
+font-weight:bold;
+}
+
+.banner{
+padding:80px 20px;
+background:url("https://wallpapercave.com/wp/wp6581334.jpg");
+background-size:cover;
+background-position:center;
+}
+
+.banner h1{
+font-size:50px;
+color:#fff;
+text-shadow:0 0 10px #000;
+}
+
+.join-btn{
+padding:15px 30px;
+background:#ff4d00;
+color:white;
+font-size:20px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.section{
+padding:50px 20px;
+}
+
+.prize{
+font-size:40px;
+color:#00ffcc;
+}
+
+form{
+max-width:400px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+input,button{
+padding:10px;
+font-size:16px;
+border-radius:5px;
+border:none;
+}
+
+button{
+background:#ff4d00;
+color:white;
+cursor:pointer;
+}
+
+table{
+margin:auto;
+border-collapse:collapse;
+width:80%;
+}
+
+td,th{
+border:1px solid white;
+padding:10px;
+}
+
+footer{
+padding:20px;
+background:#111;
+}
+
+@media(max-width:600px){
+.banner h1{
+font-size:30px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+🔥 SKT Tournament 🔥
+</header>
+
+<section class="banner">
+<h1>Free Fire Tournament</h1>
+<p>Join Now & Win Big</p>
+<button class="join-btn" onclick="scrollToForm()">Join Now</button>
+</section>
+
+<section class="section">
+<h2>💰 Prize Pool</h2>
+<p class="prize">₹500 Winner Prize</p>
+</section>
+
+<section class="section" id="register">
+<h2>📝 Player Registration</h2>
+
+<form id="playerForm">
+<input type="text" placeholder="Player Name" required>
+<input type="text" placeholder="Free Fire UID" required>
+<input type="text" placeholder="UPI ID" required>
+<button type="submit">Register</button>
+</form>
+
+</section>
+
+<section class="section">
+<h2>🏆 Leaderboard</h2>
+
+<table>
+<tr>
+<th>Rank</th>
+<th>Player</th>
+<th>Kills</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Player1</td>
+<td>12</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Player2</td>
+<td>9</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Player3</td>
+<td>7</td>
+</tr>
+
+</table>
+
+</section>
+
+<section class="section">
+<h2>📞 Contact</h2>
+<p>Instagram: @skt_tournament</p>
+<p>Email: skttournament@gmail.com</p>
+</section>
+
+<footer>
+© 2026 SKT Tournament
+</footer>
+
+<script>
+
+function scrollToForm(){
+document.getElementById("register").scrollIntoView({behavior:"smooth"});
+}
+
+document.getElementById("playerForm").addEventListener("submit",function(e){
+e.preventDefault();
+alert("Registration Successful!");
+});
+
+</script>
+
+</body>
+</html>
